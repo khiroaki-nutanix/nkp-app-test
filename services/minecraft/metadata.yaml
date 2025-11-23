@@ -1,0 +1,16 @@
+displayName: Minecraft
+description: Deploys a Minecraft Server
+allowMultipleInstances: false
+category:
+  - general
+scope:
+  - workspace
+  - project
+overview: |-
+  # Overview
+
+  Deploys a Minecraft Server.
+
+  ## More Information
+
+  For more information on this application, please reference the documentation.
